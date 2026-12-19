@@ -1,0 +1,65 @@
+HARESH KATODIYA
+AI & ML Engineer · Full-Stack Developer · Azure Fundamentals Certified
+Wankaner, Morbi, Gujarat, India
+hareshkatodiya089@gmail.com · +91 9773106368
+github.com/hareshkatodiya · linkedin.com/in/hareshkatodiya
+
+PROFILE
+Motivated B.Tech CSE (AI & ML) student at Marwadi University (2024–2028) who builds complete,
+working products end to end: RAG-based research agents, autonomous lead-generation engines,
+voice-enabled assistants, ML dashboards, and modern web frontends. Comfortable across the stack:
+model training, LLM orchestration, backend services, and polished animated UI.
+
+EDUCATION
+B.Tech CSE (AI & ML) — Marwadi University, Rajkot — 2024–2028
+
+CERTIFICATIONS
+Microsoft Certified: Azure Fundamentals (Verified)
+Cisco Certificate — Networking & Cybersecurity Fundamentals
+Database Programming with SQL — GeeksforGeeks
+Linux Essentials — Linux Professional Institute
+
+FEATURED PROJECTS
+AI Research Agent
+Autonomous research pipeline: one question → multiple search queries → fetch & clean live pages →
+score sources. RAG layer with ChromaDB produces a structured, cited report with limitations and
+confidence level. Streamlit UI, PDF export, pytest suite.
+Python · OpenAI API · ChromaDB · Streamlit · Pydantic
+
+TVB Autonomous Startup Prospecting Engine
+Venture-intelligence agent for The Venture Build that discovers and qualifies non-US Seed–Series A
+startups; Gemini evaluates criteria, founder emails validated via DNS MX checks.
+Python · Gemini · Streamlit · DNS MX
+
+JARVIS, Personal AI Assistant
+Iron Man-inspired browser assistant with voice recognition, text-to-speech, knowledge base and a
+Gmail tool-calling agent via Claude API.
+React 19 · TypeScript · Vite · Tailwind · Claude API
+
+AI Internship Readiness Checker
+AI-powered readiness assessment for students and placement teams.
+Next.js · TypeScript · Drizzle ORM
+
+DropWatch
+Price-drop notification platform with idempotent alerts, scheduled checks and a live price ticker.
+Flask · SQLAlchemy · APScheduler
+
+AI Stock Market Predictor
+Bloomberg-terminal-style dashboard with LSTM + Random Forest forecasts, email/Telegram alerts,
+PDF/Excel export.
+Streamlit · LSTM · Random Forest
+
+MORE WORK
+AI Lead Generation Agent (n8n) · Email & Ticket Automation Agent (n8n) · AI Face Detection (OpenCV) ·
+3D Interactive Resume (Three.js + GSAP) · CareerPilot AI (concept)
+
+SKILLS
+Languages: Python, TypeScript, Java, C, C++, SQL, HTML/CSS/JS
+AI/ML/DL: ML, NLP, LLMs, RAG, AI Agents, ChromaDB, Prompt Engineering, TensorFlow, Scikit-Learn,
+OpenCV, OpenAI/Gemini/Claude APIs
+Frontend: React, Next.js, Vite, Tailwind, Streamlit, Three.js, GSAP
+Backend & Automation: Flask, SQLAlchemy, Drizzle ORM, Pydantic, APScheduler, n8n, Webhooks
+Database & Tools: MySQL, SQLite, Git, GitHub, pytest, Google Colab, Microsoft Azure
+
+BY THE NUMBERS
+10+ GitHub repos · 100+ coding problems solved · 12+ projects built · 4 certifications
